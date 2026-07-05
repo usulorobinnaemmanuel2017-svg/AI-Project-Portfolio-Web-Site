@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usulor Obinna Emmanuel – Resume / CV</title>
+  <style>
+    :root {
+      --navy: #0A1628;
+      --blue: #1A56DB;
+      --sky: #2563EB;
+      --light: #F0F4FC;
+      --muted: #4B6180;
+      --border: #C8D8EE;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 11pt;
+      line-height: 1.55;
+      color: #1A2540;
+      background: #fff;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 0;
+    }
+    a { color: var(--sky); text-decoration: none; }
+
+    /* Print button (hidden on print) */
+    .print-bar {
+      background: var(--navy);
+      padding: 10px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .print-bar span { color: #8FA3C0; font-size: 0.8rem; }
+    .print-btn {
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .back-btn {
+      background: transparent;
+      color: #8FA3C0;
+      border: 1px solid #2A3A5A;
+      padding: 7px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.83rem;
+    }
+
+    /* Resume body */
+    .resume { padding: 36px 44px 40px; }
+
+    /* Header */
+    .cv-header { border-bottom: 2.5px solid var(--blue); padding-bottom: 14px; margin-bottom: 18px; }
+    .cv-name { font-size: 22pt; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; line-height: 1.1; }
+    .cv-title { font-size: 11pt; font-weight: 600; color: var(--sky); margin: 3px 0 10px; }
+    .cv-contacts { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 9.5pt; color: var(--muted); }
+    .cv-contacts span::before { margin-right: 4px; }
+
+    /* Section titles */
+    .cv-section { margin-bottom: 20px; }
+    .cv-section-title {
+      font-size: 9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--blue);
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+    }
+
+    /* Summary */
+    .cv-summary { font-size: 10.5pt; color: #2A3A5A; line-height: 1.65; }
+
+    /* Skills grid */
+    .skills-table { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 30px; }
+    .skill-row { font-size: 10pt; color: #2A3A5A; display: flex; align-items: flex-start; gap: 6px; }
+    .skill-row::before { content: '▸'; color: var(--blue); font-size: 8pt; margin-top: 2px; flex-shrink: 0; }
+
+    /* Experience & Education */
+    .cv-entry { margin-bottom: 14px; }
+    .cv-entry-header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+    .cv-entry h3 { font-size: 11pt; font-weight: 700; color: var(--navy); }
+    .cv-entry-date { font-size: 9.5pt; color: var(--muted); white-space: nowrap; font-style: italic; }
+    .cv-entry h4 { font-size: 10pt; color: var(--sky); font-weight: 600; margin: 1px 0 5px; }
+    .cv-entry ul { padding-left: 16px; }
+    .cv-entry ul li { font-size: 10pt; color: #2A3A5A; line-height: 1.6; margin-bottom: 2px; }
+
+    /* Projects */
+    .project-entry { margin-bottom: 11px; }
+    .project-entry h3 { font-size: 10.5pt; font-weight: 700; color: var(--navy); }
+    .project-entry p { font-size: 10pt; color: #2A3A5A; margin-top: 2px; }
+    .proj-tech { font-size: 9pt; color: var(--muted); font-style: italic; margin-top: 1px; }
+
+    /* Certifications */
+    .cert-item { font-size: 10pt; color: #2A3A5A; margin-bottom: 5px; display: flex; align-items: flex-start; gap: 6px; }
+    .cert-item::before { content: '✓'; color: var(--blue); font-weight: 700; flex-shrink: 0; }
+
+    /* Print styles */
+    @media print {
+      .print-bar { display: none !important; }
+      body { max-width: 100%; margin: 0; }
+      .resume { padding: 24px 32px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <button class="back-btn" onclick="window.history.back()">← Back to Portfolio</button>
+    <span>ATS-Compliant Resume — Usulor Obinna Emmanuel</span>
+    <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
+  </div>
+
+  <div class="resume">
+
+    <!-- HEADER -->
+    <div class="cv-header">
+      <div class="cv-name">USULOR OBINNA EMMANUEL</div>
+      <div class="cv-title">Full Stack &amp; AI Engineer | Geoscience Professional</div>
+      <div class="cv-contacts">
+        <span>📍 Enugu State, Nigeria</span>
+        <span>📞 +234 706 915 2197</span>
+        <span>✉ <a href="mailto:usulorobinnaemmanuel2017@gmail.com">usulorobinnaemmanuel2017@gmail.com</a></span>
+        <span>🔗 <a href="https://www.linkedin.com/in/obinna-usulor-79a657116">linkedin.com/in/obinna-usulor-79a657116</a></span>
+        <span>💻 <a href="https://github.com/usulorobinnaemmanuel2017-svg">github.com/usulorobinnaemmanuel2017-svg</a></span>
+      </div>
+    </div>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <div class="cv-section">
+      <div class="cv-section-title">Professional Summary</div>
+      <p class="cv-summary">
+        Full Stack &amp; AI Engineer and Geoscience professional with hands-on experience in HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), Git, and Responsive Web Design. Combines analytical problem-solving skills developed through geoscience, ICT support, and operations management with modern full stack web development and AI-integrated application practices. Passionate about building accessible, responsive, intelligent, and user-focused web applications. Available for full stack, AI engineering, and frontend development roles, freelance projects, and remote collaboration.
+      </p>
+    </div>
+
+    <!-- TECHNICAL SKILLS -->
+    <div class="cv-section">
+      <div class="cv-section-title">Technical Skills</div>
+      <div class="skills-table">
+        <div class="skill-row">HTML5 &amp; CSS3</div>
+        <div class="skill-row">Tailwind CSS</div>
+        <div class="skill-row">JavaScript (ES6+)</div>
+        <div class="skill-row">Responsive Web Design</div>
+        <div class="skill-row">Git &amp; GitHub</div>
+        <div class="skill-row">Version Control &amp; Team Collaboration</div>
+        <div class="skill-row">GIS (Basic) – ArcGIS / QGIS</div>
+        <div class="skill-row">KoboToolbox &amp; ODK</div>
+        <div class="skill-row">Microsoft Office Suite</div>
+        <div class="skill-row">Technical Documentation</div>
+        <div class="skill-row">Accessibility (WCAG basics)</div>
+        <div class="skill-row">Cross-Browser &amp; Mobile Testing</div>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="cv-section">
+      <div class="cv-section-title">Projects</div>
+
+      <div class="project-entry">
+        <h3>Portfolio Website</h3>
+        <p>Designed and developed a fully responsive single-page personal portfolio to showcase skills, projects, and career history. Implemented sticky navigation, scroll animations, and an ATS-compliant resume integration.</p>
+        <div class="proj-tech">Technologies: HTML5, CSS3, JavaScript, Git, GitHub</div>
+      </div>
+
+      <div class="project-entry">
+        <h3>Travel Agency Website <span style="font-weight:400;font-size:9.5pt;color:#4B6180;">– Group Project</span></h3>
+        <p>Collaborated in a team to build a modern, responsive travel booking and information portal. Managed component development and Git-based collaboration across multiple contributors.</p>
+        <div class="proj-tech">Technologies: HTML5, CSS3, Responsive Design, GitHub</div>
+      </div>
+
+      <div class="project-entry">
+        <h3>Tailwind Recreation Project</h3>
+        <p>Achieved pixel-accurate recreation of an existing production UI using solely Tailwind CSS utility classes, demonstrating design-to-code translation ability.</p>
+        <div class="proj-tech">Technologies: Tailwind CSS, HTML5, Responsive Design</div>
+      </div>
+
+      <div class="project-entry">
+        <h3>Online Marketplace Catalogue</h3>
+        <p>Built a clean, accessible HTML-first product catalogue with CSS Grid layout and a category-filter UX for small business use. Validated with W3C HTML Validator; deployed to GitHub Pages.</p>
+        <div class="proj-tech">Technologies: HTML5, CSS Grid, GitHub Pages</div>
+      </div>
+
+      <div class="project-entry">
+        <h3>Personal HTML Frontend Project (ETTP)</h3>
+        <p>Completed a series of practice pages covering semantic HTML, forms, tables, flexbox, media queries, and ARIA accessibility patterns as part of the ETTP frontend development curriculum.</p>
+        <div class="proj-tech">Technologies: HTML5, CSS3, Flexbox, Accessibility (ARIA)</div>
+      </div>
+    </div>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <div class="cv-section">
+      <div class="cv-section-title">Professional Experience</div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-header">
+          <h3>Facilities / Operations Manager</h3>
+          <span class="cv-entry-date">2022 – Present</span>
+        </div>
+        <h4>Famzy Nigeria Limited</h4>
+        <ul>
+          <li>Oversee day-to-day facilities and operations, coordinating vendors and logistics across the organization.</li>
+          <li>Implement digital tools and documentation systems to improve operational efficiency.</li>
+          <li>Lead cross-functional teams, applying structured problem-solving and data-driven decision making.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-header">
+          <h3>Pharmacy Technician / Manager</h3>
+          <span class="cv-entry-date">2020 – 2022</span>
+        </div>
+        <h4>Famzy Nigeria Limited</h4>
+        <ul>
+          <li>Managed pharmaceutical inventory, patient records, and regulatory compliance documentation.</li>
+          <li>Applied rigorous attention to detail in a regulated healthcare environment.</li>
+          <li>Supervised dispensary staff and maintained high standards of service delivery.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-header">
+          <h3>ICT Support Intern (NYSC)</h3>
+          <span class="cv-entry-date">2018 – 2020</span>
+        </div>
+        <h4>Delta State Ministry of Economic Planning</h4>
+        <ul>
+          <li>Provided ICT support to ministry staff; troubleshot hardware and software issues.</li>
+          <li>Assisted with database management, technical documentation, and GIS data collection.</li>
+          <li>Contributed to economic planning data workflows using digital tools.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="cv-section">
+      <div class="cv-section-title">Education</div>
+      <div class="cv-entry">
+        <div class="cv-entry-header">
+          <h3>B.Sc. Geology and Exploration Geophysics</h3>
+          <span class="cv-entry-date">Graduated</span>
+        </div>
+        <h4>Ebonyi State University, Nigeria</h4>
+      </div>
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <div class="cv-section">
+      <div class="cv-section-title">Certifications</div>
+      <div class="cert-item">GIS Applications in Mapping and Conservation of Protected Areas in Africa</div>
+      <div class="cert-item">Seismic Interpretation and Well Logging</div>
+      <div class="cert-item">Frontend Web Development – ETTP Program (HTML5, CSS3, Tailwind CSS, JavaScript, Git &amp; GitHub)</div>
+    </div>
+    
+
+    <!-- LANGUAGES & ADDITIONAL -->
+    <div class="cv-section">
+      <div class="cv-section-title">Additional Information</div>
+      <div class="skills-table">
+        <div class="skill-row">Languages: English (Fluent)</div>
+        <div class="skill-row">Available: Full-time, Part-time, Remote</div>
+        <div class="skill-row">Location: Enugu State, Nigeria</div>
+        <div class="skill-row">Open to relocation: Yes (flexible)</div>
+      </div>
+    </div>
+
+  </div><!-- /resume -->
+
+</body>
+</html>
