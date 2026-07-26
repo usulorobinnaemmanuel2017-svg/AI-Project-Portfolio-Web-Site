@@ -114,6 +114,14 @@
     .hero-role strong { color: var(--sky); font-weight: 600; }
     .hero-bio { max-width: 520px; color: var(--text2); line-height: 1.75; margin-bottom: 2rem; }
 
+     /* ── TICKER ── */
+  #ticker { background:var(--gold); padding:8px 0; overflow:hidden; }
+  .ticker-inner { display:flex; gap:60px; white-space:nowrap;
+    animation: ticker 28s linear infinite; }
+  .ticker-inner span { font-weight:600; font-size:.85rem; color:#60a5fa; }
+  @keyframes ticker { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+  
     /* Buttons */
     .btn-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 2rem; }
     .btn-primary {
@@ -377,7 +385,7 @@
     <div class="hero-photo-wrap fade-in-2">
       <div class="hero-photo-ring">
         <div class="hero-photo-inner">
-          <img src="./me standing.jpg" alt="Usulor Obinna Emmanuel" />
+          <img src="./images/me standing.jpg" alt="Usulor Obinna Emmanuel" />
         </div>
       </div>
       <span class="photo-badge badge-geo">&#127757; Geoscience</span>
@@ -431,6 +439,105 @@
   </div>
 </section>
 
+<!-- ================= CAREER JOURNEY ================= -->
+
+ <section id="journey" class="py-24 px-6 bg-slate-950">
+
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-blue-500">
+              My Career Transition Journey
+        </h2>
+
+        <p class="mt-5 text-slate-400">
+                From Geoscience to Software Engineering —
+                A Journey of Purpose, Persistence and Growth.
+        </p>
+      </div>
+
+      <div class="flex justify-center py-12">
+        <video controls style="width:100%; max-width:700px; height:400px; object-fit:contain; border-radius:16px;">
+        <source src="./my-transition-journey.mp4" type="video/mp4">
+        </video>
+
+      </div>
+
+
+      <!-- ══════════════ TICKER ══════════════ -->
+      <div id="ticker">
+        <div class="ticker-inner">
+
+          <span>
+            "Every challenge I faced during my transition strengthened my belief that persistence and continuous learning can open new opportunities."
+
+          </span>
+        </div>
+      </div>
+
+      
+      <!--CARD 1--------------->
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+
+        <div class="bg-slate-900 py-24 px-30 flex flex-col gap-4 justify-center  rounded-2xl">
+          
+          <h3 class="text-blue-500 font-bold mb-3">
+
+               🌍 Background
+
+          </h3>
+
+          <p class="text-slate-40 px-10 flex">
+
+              Started my career in Geoscience where I developed
+              analytical thinking, research skills and
+              problem-solving abilities.
+
+          </p>
+
+        </div>
+
+        <div class="bg-slate-900 rounded-2xl p-6">
+
+          <h3 class="text-blue-500 font-bold mb-3">
+
+              💻 Transition
+
+          </h3>
+
+          <p class="text-slate-400">
+
+                    I made the courageous decision to transition into
+                    Software Engineering, embracing continuous learning
+                    and practical project development.
+
+                </p>
+
+            </div>
+
+            <div class="bg-slate-900 rounded-2xl p-6">
+
+                <h3 class="text-blue-500 font-bold mb-3">
+
+                    🚀 Today
+
+                </h3>
+
+                <p class="text-slate-400">
+
+                    I now build responsive web applications while
+                    continuously improving my frontend development
+                    and software engineering skills.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 <!-- ══ PROJECTS ══ -->
 <section id="projects">
   <span class="section-label">Work</span>
@@ -443,6 +550,9 @@
       <div class="proj-banner" style="background:linear-gradient(135deg,#0A1628,#1A56DB)">
         &#129489;&#8205;&#128187; <span class="proj-num">01</span>
       </div>
+
+      
+
       <div class="proj-body">
         <div class="proj-type">Personal Branding</div>
         <h3>Portfolio Website</h3>
@@ -457,12 +567,34 @@
           </div>
         </details>
         <div class="proj-tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Tailwind</span><span class="tag">Git</span></div>
+
+         <div class="mt-6">
+
+            <a href="https://github.com/usulorobinnaemmanuel2017-svg/Portfolio-Website.git"
+                target="_blank">
+
+                View Repository →
+
+            </a>
+
+        </div>
       </div>
     </div>
+
+    
 
     <div class="proj-card">
       <div class="proj-banner" style="background:linear-gradient(135deg,#0F2040,#0D7B5E)">
         &#9992;&#65039; <span class="proj-num">02</span>
+       
+        <!-- Embedded Video -->
+        <div class="project-video">
+            <video controls autoplay muted loop width="100%" poster="Images/portfolio-thumbnail.jpg">
+                <source src="./travel website.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+         
       </div>
       <div class="proj-body">
         <div class="proj-type">Group Project &middot; Web App</div>
@@ -478,6 +610,17 @@
           </div>
         </details>
         <div class="proj-tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">GitHub</span></div>
+
+        <div class="mt-6">
+
+            <a href="https://github.com/Cynthie-Abah/travel-agency-website.git"
+                target="_blank">
+
+                View Repository →
+
+            </a>
+
+        </div>
       </div>
     </div>
 
@@ -498,12 +641,24 @@
           </div>
         </details>
         <div class="proj-tags"><span class="tag">Tailwind CSS</span><span class="tag">HTML5</span></div>
+
+          <div class="mt-6">
+
+            <a href="https://github.com/usulorobinnaemmanuel2017-svg/Tailwind-project.git"
+                target="_blank">
+
+                View Repository →
+
+            </a>
+
+        </div>
       </div>
     </div>
 
     <div class="proj-card">
       <div class="proj-banner" style="background:linear-gradient(135deg,#0F2040,#B45309)">
         &#128722; <span class="proj-num">04</span>
+        
       </div>
       <div class="proj-body">
         <div class="proj-type">E-Commerce &middot; Frontend</div>
@@ -518,6 +673,17 @@
           </div>
         </details>
         <div class="proj-tags"><span class="tag">HTML5</span><span class="tag">CSS Grid</span><span class="tag">GitHub Pages</span></div>
+
+         <div class="mt-6">
+
+            <a href="https://github.com/usulorobinnaemmanuel2017-svg/html-group24-projects.git"
+                target="_blank">
+
+                View Repository →
+
+            </a>
+
+        </div>
       </div>
     </div>
 
@@ -538,8 +704,403 @@
           </div>
         </details>
         <div class="proj-tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Flexbox</span><span class="tag">Accessibility</span></div>
+
+         <div class="mt-6">
+
+            <a href="https://github.com/usulorobinnaemmanuel2017-svg/personal-project-html.git"
+                target="_blank">
+
+                View Repository →
+
+            </a>
+
+        </div>
       </div>
     </div>
+
+    <div class="proj-card">
+
+    <div class="proj-banner" style="background:linear-gradient(135deg,#0A1628,#0E7490)">
+
+        🏦 <span class="proj-num">10</span>
+
+        <!-- Embedded Video -->
+        <div class="project-video">
+            <video controls autoplay muted loop width="100%" poster="Images/portfolio-thumbnail.jpg">
+                <source src="./microfinance.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+    </div>
+
+    <div class="proj-body">
+
+        <div class="proj-type">
+
+            FinTech Project &middot; Personal Project
+
+        </div>
+
+        <h3>Microfinance Bank Website</h3>
+
+        <p>
+
+            Designed and developed a responsive microfinance banking website to
+            showcase banking services, improve customer engagement, and present
+            financial products through a clean and professional user interface.
+
+        </p>
+
+        <details>
+
+            <summary>
+
+                View Build Process
+
+                <span class="chev">&#8964;</span>
+
+            </summary>
+
+            <div class="steps">
+
+                <div class="step">
+
+                    <span class="step-n">1</span>
+
+                    <div class="step-text">
+
+                        <strong>Research & Planning</strong>
+
+                        Studied modern banking websites and identified essential
+                        sections including loans, savings, customer support and
+                        call-to-action components.
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span class="step-n">2</span>
+
+                    <div class="step-text">
+
+                        <strong>UI Development</strong>
+
+                        Built responsive layouts using HTML and Tailwind CSS
+                        while maintaining accessibility and consistency.
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span class="step-n">3</span>
+
+                    <div class="step-text">
+
+                        <strong>Deployment</strong>
+
+                        Uploaded the project to GitHub for version control,
+                        documentation and portfolio showcase.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+        <div class="proj-tags">
+
+            <span class="tag">HTML5</span>
+
+            <span class="tag">Tailwind CSS</span>
+
+            <span class="tag">Responsive Design</span>
+
+            <span class="tag">GitHub</span>
+
+        </div>
+
+        <div class="mt-6">
+
+            <a href="https://github.com/usulorobinnaemmanuel2017-svg/project-Microfinance-Bank"
+                target="_blank">
+
+                View Repository →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="proj-card">
+
+    <div class="proj-banner" style="background:linear-gradient(135deg,#F59E0B,#EA580C)">
+
+        📚 <span class="proj-num">12</span>
+
+        <!-- Embedded Video -->
+        <div class="project-video">
+            <video controls autoplay muted loop width="100%" poster="Images/portfolio-thumbnail.jpg">
+                <source src="./e-book.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+    </div>
+
+    <div class="proj-body">
+
+        <div class="proj-type">
+
+            AI Publishing Project &middot; Amazon KDP
+
+        </div>
+
+        <h3>Rise &amp; Thrive – AI-Assisted eBook Publishing</h3>
+
+        <p>
+
+            Designed and developed a complete motivational wellness eBook from
+            concept to publication using AI-assisted workflows. The project
+            involved creative writing, story development, page layout planning,
+            illustration direction, professional editing, typography, and
+            Amazon Kindle Direct Publishing (KDP) preparation.
+
+        </p>
+
+        <details>
+
+            <summary>
+
+                View Project Journey
+
+                <span class="chev">&#8964;</span>
+
+            </summary>
+
+            <div class="steps">
+
+                <div class="step">
+
+                    <span class="step-n">1</span>
+
+                    <div class="step-text">
+
+                        <strong>Concept &amp; Story Development</strong><br>
+
+                        Planned the entire book structure, developed the
+                        storyline, created the main character (Ada), defined
+                        motivational themes, chapter flow, reader engagement,
+                        and publishing strategy for Amazon KDP.
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span class="step-n">2</span>
+
+                    <div class="step-text">
+
+                        <strong>AI Content Creation &amp; Editing</strong><br>
+
+                        Collaborated with AI to write and refine the manuscript,
+                        strengthen storytelling, create inspirational quotes,
+                        wellness challenges, reflection questions, and produce
+                        an engaging 24-page illustrated book structure while
+                        maintaining editorial control.
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span class="step-n">3</span>
+
+                    <div class="step-text">
+
+                        <strong>Book Design &amp; Publishing Workflow</strong><br>
+
+                        Planned the professional cover design, typography,
+                        illustration placement, editable manuscript, print-ready
+                        layout, Kindle formatting, and Amazon KDP publishing
+                        workflow for both paperback and eBook editions.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+        <div class="proj-tags">
+
+            <span class="tag">ChatGPT</span>
+
+            <span class="tag">Prompt Engineering</span>
+
+            <span class="tag">Creative Writing</span>
+
+            <span class="tag">Book Design</span>
+
+            <span class="tag">Typography</span>
+
+            <span class="tag">Amazon KDP</span>
+
+            <span class="tag">Selar Publishing</span>
+
+        </div>
+
+        <div class="mt-6">
+
+            <a href="https://selar.com/8551191w18"
+                target="_blank">
+
+                Click to Buy now →
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+<div class="proj-card">
+
+    <div class="proj-banner" style="background:linear-gradient(135deg,#7C2D12,#EA580C)">
+
+        🍲 <span class="proj-num">12</span>
+       
+        <!-- Embedded Video -->
+        <div class="project-video">
+            <video controls autoplay muted loop width="100%" poster="Images/portfolio-thumbnail.jpg">
+                <source src="./mamaput demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+    </div>
+
+    <div class="proj-body">
+
+        <div class="proj-type">
+
+            Restaurant Website &middot; AI Project
+
+        </div>
+
+        <h3>MamaPut Online</h3>
+
+        <p>
+
+            Created a responsive restaurant website promoting local cuisine
+            through an engaging interface, intuitive navigation and visually
+            appealing food presentation.
+
+        </p>
+
+        <details>
+
+            <summary>
+
+                View Build Process
+
+                <span class="chev">&#8964;</span>
+
+            </summary>
+
+            <div class="steps">
+
+                <div class="step">
+
+                    <span class="step-n">1</span>
+
+                    <div class="step-text">
+
+                        <strong>Concept Design</strong>
+
+                        Planned the website structure focusing on menu
+                        presentation, customer engagement and ordering
+                        experience.
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span class="step-n">2</span>
+
+                    <div class="step-text">
+
+                        <strong>Frontend Development</strong>
+
+                        Built responsive pages using semantic HTML and Tailwind
+                        CSS with emphasis on usability and mobile-first design.
+
+                    </div>
+
+                </div>
+
+                <div class="step">
+
+                    <span class="step-n">3</span>
+
+                    <div class="step-text">
+
+                        <strong>Testing & Delivery</strong>
+
+                        Tested responsiveness across screen sizes and published
+                        the completed project to GitHub.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+        <div class="proj-tags">
+
+            <span class="tag">HTML5</span>
+
+            <span class="tag">Tailwind CSS</span>
+
+            <span class="tag">Responsive UI</span>
+
+            <span class="tag">GitHub</span>
+
+        </div>
+
+        <div class="mt-6">
+
+            <a href="https://github.com/usulorobinnaemmanuel2017-svg/AI-project-MamaPutOnline"
+                target="_blank">
+
+                View Repository →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
 
   </div>
 </section>
@@ -599,9 +1160,9 @@
     <div class="edu-card">
       <div class="edu-icon">&#128225;</div>
       <div>
-        <h3>Seismic Interpretation and Well Logging</h3>
-        <p>Professional Certification</p>
-        <span class="tag" style="margin-top:.5rem;display:inline-block">Geophysics &middot; Oil &amp; Gas</span>
+        <h3>Qualty Assurance Assessor - ICT (LEVEL 1&2)</h3>
+        <p>Occupational Certification with National Board for Tecchnical Education (NBTE)</p>
+        <span class="tag" style="margin-top:.5rem;display:inline-block">ICT </span>
       </div>
     </div>
     <div class="edu-card">
